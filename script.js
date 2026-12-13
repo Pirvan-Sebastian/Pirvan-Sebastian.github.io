@@ -21,6 +21,11 @@ const playlist = [
     src: "media/film4.mp4",
     subtitrari: "",
   },
+  {
+    titlu: "filmaudio2comp.mp4",
+    src: "media/filmaudio2comp.mp4",
+    subtitrari: "",
+  },
 ];
 // const playlist = [];
 let indexCurent = 0;
