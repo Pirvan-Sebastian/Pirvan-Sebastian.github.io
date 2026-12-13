@@ -1,0 +1,43 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Video Player</title>
+
+    <!-- legare fisiere CSS si JS -->
+    <link rel="stylesheet" href="./2_1085_Pirvan_Sebastian_Daniel.css" />
+    <script src="./2_1085_Pirvan_Sebastian_Daniel.js"></script>
+  </head>
+
+  <body>
+    <div class="bara-efecte">
+      <label for="selectEfect">Efect video:</label>
+      <select id="selectEfect">
+        <option value="normal">Normal</option>
+        <option value="invert">Inversare culori</option>
+        <option value="grayscale">Alb-negru</option>
+        <option value="contrast">Contrast ridicat</option>
+      </select>
+    </div>
+    <video id="videoSursa" preload="metadata"></video>
+    <canvas id="canvasPlayer" width="800" height="450"></canvas>
+    <ul id="listaPlaylist"></ul>
+    <div>
+      <label id="drop-zone">
+        Drop VIDEOS here, or click to upload.
+        <input type="file" id="file-input" multiple accept="video/*" />
+      </label>
+
+      <label id="drop-zone-JSON">
+        Drop SUBTITLES here, or click to upload.
+        <input
+          type="file"
+          id="file-input-JSON"
+          multiple
+          accept=".json,application/json"
+        />
+      </label>
+    </div>
+  </body>
+</html>
